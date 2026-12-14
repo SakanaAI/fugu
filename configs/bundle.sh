@@ -5,7 +5,7 @@ BUNDLE_SCHEMA=1
 BUNDLE_DEFAULT_MODEL="fugu-max"
 BUNDLE_MODEL_CATALOG="files/fugu.json"
 
-BUNDLE_CODEX_VERSION="0.172.0"
+BUNDLE_CODEX_VERSION="0.177.4"
 
 FILES=(
   "files/fugu.json::fugu.json"
